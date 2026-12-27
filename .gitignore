@@ -1,0 +1,4 @@
+venv/
+cookie_cats.csv
+.DS_Store
+.agents/
